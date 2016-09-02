@@ -1,1 +1,1 @@
-JAUS
+https://github.com/kframework/jaus-semantics
