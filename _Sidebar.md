@@ -1,3 +1,3 @@
-* Semantics
- * [[WASM]]
- * [[JAUS]]
+* Language Semantics
+ * [[WASM Semantics]]
+ * [[JAUS Semantics]]
