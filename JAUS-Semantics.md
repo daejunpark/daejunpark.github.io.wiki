@@ -1,8 +1,8 @@
 https://github.com/kframework/jaus-semantics
 
-### Under-specified Behaviors
+## Under-specified Behaviors
 
-#### Entry/exit actions for nested states
+### Entry/exit actions for nested states
 
 Spec says (in p34):
 > If a transition results in a nested state being entered, the entry and exit actions of the super-states are executed in the order of the nesting ...
@@ -46,7 +46,7 @@ _[Our semantics took the first interpretation.]_
 
 
 
-#### Entry/exit actions for nested states (more complicated)
+### Entry/exit actions for nested states (more complicated)
 
 Examples:
 
