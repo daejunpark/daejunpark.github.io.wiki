@@ -1,3 +1,3 @@
 * Semantics
- * WASM
- * JAUS
+ * [[WASM]]
+ * [[JAUS]]
