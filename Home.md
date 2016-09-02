@@ -1,1 +1,1 @@
-Welcome to [Daejun Park](https://daejunpark.github.io)'s wiki!
+Welcome to [Daejun Park](https://daejunpark.github.io)'s wiki. Use the sidebar on the right.
