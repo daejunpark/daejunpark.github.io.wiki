@@ -75,7 +75,8 @@ _[Our semantics took the first interpretation.]_
 1. `OutS00 ~> ................ InS01`
 1. `OutS00 ~> OutS0 ~> InS0 ~> InS01`
 
-The first one seems natural at the first sight, but it is not when a pop transition is involed.
+The first one seems natural at the first sight, since the second one introduces the seemingly redundant actions.
+However, it becomes no longer natural when a pop transition is involed.
 For example, suppose a sequence of transitions:
 starting from `S00`,
 a push transition to `S01`, followed by
