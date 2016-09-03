@@ -48,7 +48,7 @@ _[Our semantics took the first interpretation.]_
 
 
 
-### Entry/exit actions for nested states (more complicated)
+### Entry/exit actions for push/pop transitions across nested states
 
 Examples:
 
@@ -97,24 +97,8 @@ These two examples imply the conflicting interpretations, thus no natural interp
 
 
 
-### Evaluation of guard conditions
 
-```xml
-<state name='S0'>
-  <transition name='T1'> <guard condition='C1()' /> ... </transition>
-  <transition name='T1'> <guard condition='C2()' /> ... </transition>
-  <transition name='T1'> <guard condition='C3()' /> ... </transition>
-</state>
-```
-
-Suppose the current state is `S0` and an event `T1` is occurred, where `C1()` is supposed to return false and `C2()` return true.
-Will `C3()` be evaluated?
-This matters when evaluation of the conditions has side effects.
-
-_[Our semantics stops evaluating conditions once one is found.]_
-
-
-### Nested states and transitions
+### Transition inheritance for nested states
 
 If no transition is matched in the current (nested) state, it is natural to consider transitions of its parent state, if any.
 
@@ -135,7 +119,7 @@ but it is not explicitly specified in the standard document.
 
 
 
-### Default states and transition precedence
+### Transition precedence for default states and nested states
 
 A default state is nothing but a list of transitions that will be inherited by other (ordinary) states.
 Thus, if no transition in the current state is matched, transitions of the default state of the parent should be considered before the parent transitions.
@@ -170,4 +154,21 @@ Thus, the default state can be de-sugared by simply placing its transitions befo
 ```
 
 Our semantics, thus, omits to specify the default state, but simply assumes that default states are de-sugared in advance.
+
+
+### Evaluation of guard conditions
+
+```xml
+<state name='S0'>
+  <transition name='T1'> <guard condition='C1()' /> ... </transition>
+  <transition name='T1'> <guard condition='C2()' /> ... </transition>
+  <transition name='T1'> <guard condition='C3()' /> ... </transition>
+</state>
+```
+
+Suppose the current state is `S0` and an event `T1` is occurred, where `C1()` is supposed to return false and `C2()` return true.
+Will `C3()` be evaluated?
+This matters when evaluation of the conditions has side effects.
+
+_[Our semantics stops evaluating conditions once one is found.]_
 
