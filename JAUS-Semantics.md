@@ -119,7 +119,7 @@ but it is not explicitly specified in the standard document.
 
 
 
-### Transition precedence for default states and nested states
+### Transition precedence for nested states with default states
 
 A default state is nothing but a list of transitions that will be inherited by other (ordinary) states.
 Thus, if no transition in the current state is matched, transitions of the default state of the parent should be considered before the parent transitions.
