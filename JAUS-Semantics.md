@@ -172,3 +172,16 @@ This matters when evaluation of the conditions has side effects.
 
 _[Our semantics stops evaluating conditions once one is found.]_
 
+
+### Names of nested states
+
+Our semantics assumes that names of any states (regardless of being nested or not) should be unique under the scope of a FSM. An easy way to ensure this is to have a name for a nested state to have its parent state's name as the prefix. For example,
+
+```xml
+<state name='S0'>
+  <state name='S0.0'>
+    ...
+  </state>
+  ...
+</state>
+```
