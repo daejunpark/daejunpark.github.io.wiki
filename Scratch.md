@@ -4,3 +4,12 @@
  * assoc-comm matching vs map operators (store/select)
 
 
+ * algorithm of equivalence check; correctness proof
+ * non-determinism
+   * random, malloc, heap graph isomorphism
+   * return random() vs return random()
+   * return malloc() vs malloc(); return malloc()
+   * p = malloc(); *p = 1; q = malloc(); *q = 2 vs a = malloc(); *a = 1; b = malloc(); *b = 2
+   * p = malloc(); *p = 1; q = malloc(); *q = 2 vs a = malloc(); *a = 2; b = malloc(); *b = 1
+ * llvm/x86 semantics features
+ * benchmark program features
