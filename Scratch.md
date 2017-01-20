@@ -3,6 +3,7 @@
  * support array property fragment theory in prover frontend
  * assoc-comm matching vs map operators (store/select)
 
+----
 
  * algorithm of equivalence check; correctness proof
  * non-determinism
