@@ -17,3 +17,16 @@
    * p = malloc(); *p = 1; q = malloc(); *q = 2 vs a = malloc(); *a = 2; b = malloc(); *b = 1
  * llvm/x86 semantics features
  * benchmark program features
+
+----
+
+ * in symbolic execution, non-deterministic program is not special. or, deterministic program becomes non-deterministic. but by nature, symbolic execution can reason about non-determinism very well.
+ * two types of non-determinism:
+   * don't-care: malloc: we can handle by synchronization points
+   * don't-know: choice: by symbolic execution
+ * trace-equivalence vs branching-equivalence:
+   * we can support both, and even more flexibility by controlling syntonization point
+   * trace-equiv: synchronization points only in the beginning and in the end only.
+   * branching-equiv: synchronization points in each branches.
+   * ???? may not be true...
+
