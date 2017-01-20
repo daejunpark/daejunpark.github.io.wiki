@@ -29,9 +29,9 @@
    * trace-equiv: single synchronization points (by merging all states) for each program points
    * branching-equiv: multiple synchronization points in each branches (program points)
    * e.g.,
-     * T1 = { x-a->y, y-b->z1, y-b->z2 }, T2 = { x-a->y1, x-a->y2, y1-b->z1, y2-b->z2 }
+     * T1 = { x-a->y, y-b->z1, y-b->z2 }, T2 = { x'-a->y1', x'-a->y2', y1'-b->z1', y2'-b->z2' }
      * T1 is trace-equiv to T2, not branching-equiv
-     * T1 == T2 in synchro: (x,x), (y,{y1,y2}), ({z1,z2},{z1,z2})
-     * T1 == T2 in synchro: (x,x), (y,{y1,y2}), (z1,z1) (z2,z2)
-     * T1 != T2 in synchro: (x,x), (y,y1) (y,y2), ({z1,z2},{z1,z2})
-     * T1 != T2 in synchro: (x,x), (y,y1) (y,y2), (z1,z1), (z2,z2)
+     * T1 == T2 in synchro: (x,x'), (y,{y1',y2'}), ({z1,z2},{z1',z2'})
+     * T1 == T2 in synchro: (x,x'), (y,{y1',y2'}), (z1,z1') (z2,z2')
+     * T1 != T2 in synchro: (x,x'), (y,y1') (y,y2'), ({z1,z2},{z1',z2'})
+     * T1 != T2 in synchro: (x,x'), (y,y1') (y,y2'), (z1,z1'), (z2,z2')
